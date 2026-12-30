@@ -1970,7 +1970,7 @@ projects.push(project141);
 
 var project142 = {
     id: "projectButton142",
-    title: "你既顺从又强大 ",
+    title: "你既权威又强大 ",
     priceTag: "",
     description: "我们争吵不休且软弱。现在我们被击败了...",
     trigger: function(){return project141.flag == 1},
